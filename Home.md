@@ -29,18 +29,21 @@ function letTest() {
 
 # 数组有四种方式：
 
-`var arr1 = new Array('a', 'b', 'c');    //这是一个预定义的数组，在创建时初始化`
-`var arr2 = ['a', 'b', 'c' ];       //同样是在创建时初始化，但是这种创建更为简洁直观`
-`var arr3 = new Array( );   var arr4 = [ ];     //这两种是创建空的数组`
+var arr1 = new Array('a', 'b', 'c');    //这是一个预定义的数组，在创建时初始化
+var arr2 = ['a', 'b', 'c' ];       //同样是在创建时初始化，但是这种创建更为简洁直观
+var arr3 = new Array( );   var arr4 = [ ];     //这两种是创建空的数组
 
 在数组操作中，最值得注意的是下标的使用，容易出错
 对象的创建，一般推荐使用
 
-`var people = {name : 'Tom', age : 21 , eat : function(){  }    }`
+var people = 
+
+{name : 'Tom', age : 21 , eat : function(){  }    }
 
 也可先创建对象再追加属性和方法
 
-`var people = new Object();`
-`people.name = 'Tom';   `
-`people.age = 21;  `
-`people.eat = function(){  }`
+var people = new Object();
+
+people.name = 'Tom';   
+people.age = 21;  
+people.eat = function(){  }
